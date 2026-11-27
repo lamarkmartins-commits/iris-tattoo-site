@@ -1,480 +1,336 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Iris Tattoo — Portfolio &amp; Works (@iristattoo_)</title>
-  <meta name="description" content="Portfólio autoral de Iris Tattoo. Arquivo visual de trabalhos, processo artístico e informações de contato e agendamento via @iristattoo_.">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#F3F2EE">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iris Tattoo — Tatuagem autoral em João Pessoa | Blackwork e Fineline</title>
+  <meta name="description" content="Tatuagem autoral em blackwork e fineline, desenhada à mão por Iris Xavier (Iris Tattoo) em João Pessoa, Paraíba. Portfólio, sobre a artista e pedido de orçamento.">
+  <meta name="theme-color" content="#0e0d0c">
+  <meta name="color-scheme" content="dark">
 
-  <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Iris Tattoo — Portfolio &amp; Works">
-  <meta property="og:description" content="Arquivo visual autoral de Iris Tattoo (@iristattoo_).">
-  <meta property="og:image" content="assets/images/misc/og-cover.webp">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Iris Tattoo">
+  <meta property="og:title" content="Iris Tattoo — Tatuagem autoral em João Pessoa">
+  <meta property="og:description" content="Blackwork e fineline desenhados à mão, em João Pessoa. Cada tatuagem é pensada para ser única, feita para uma pessoa.">
+  <meta property="og:image" content="assets/images/avatar-hero.jpg">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Retrato de Iris Xavier, tatuadora.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Iris Tattoo — Portfolio &amp; Works">
-  <meta name="twitter:description" content="Arquivo visual autoral de Iris Tattoo (@iristattoo_).">
+  <meta name="twitter:title" content="Iris Tattoo — Tatuagem autoral em João Pessoa">
+  <meta name="twitter:description" content="Blackwork e fineline desenhados à mão, em João Pessoa.">
+  <meta name="twitter:image" content="assets/images/avatar-hero.jpg">
+  <meta name="twitter:image:alt" content="Retrato de Iris Xavier, tatuadora.">
 
-  <!-- Favicon SVG minimalista -->
-  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preload" as="image" href="assets/images/avatar-hero.jpg">
 
-  <!-- Tipografia Editorial (Carregamento otimizado sem bloqueio) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="/style.css">
-
-  <!-- Structured Data (Apenas dados publicamente verificados) -->
+  <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Iris Tattoo",
-    "alternateName": "iristattoo_",
-    "jobTitle": "Tattoo Artist",
-    "sameAs": [
-      "https://www.instagram.com/iristattoo_/"
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "#iris",
+        "name": "Iris Xavier",
+        "alternateName": "Iris Tattoo",
+        "jobTitle": "Tatuadora",
+        "description": "Tatuadora autoral em João Pessoa, Paraíba. Blackwork e fineline desenhados à mão.",
+        "address": { "@type": "PostalAddress", "addressLocality": "João Pessoa", "addressRegion": "PB", "addressCountry": "BR" },
+        "sameAs": [
+          "https://www.instagram.com/iristattoo_/",
+          "https://www.threads.com/@iristattoo_"
+        ],
+        "knowsAbout": ["Blackwork", "Fineline", "Tatuagem autoral"]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Iris Tattoo",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "#iris" }
+      }
     ]
   }
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+  <a class="skip" href="#trabalhos">Pular para os trabalhos</a>
+  <div class="progress" aria-hidden="true"><span data-progress></span></div>
 
-  <!-- Barra discreta de progresso de leitura -->
-  <div class="scroll-progress" aria-hidden="true">
-    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
-  </div>
-
-  <!-- Cursor customizado minimalista (Desktop Pointer) -->
-  <div class="custom-cursor" id="customCursor" aria-hidden="true">
-    <span class="custom-cursor__label">VER</span>
-  </div>
-
-  <!-- Header Minimalista -->
-  <header class="site-header" id="siteHeader">
-    <div class="container site-header__inner">
-      <a href="#top" class="site-logo" aria-label="Iris Tattoo — Início">
-        IRIS
-      </a>
-
-      <nav class="site-nav" aria-label="Navegação principal">
-        <ul class="site-nav__list">
-          <li><a href="#works" class="site-nav__link">Works</a></li>
-          <li><a href="#about" class="site-nav__link">About</a></li>
-          <li><a href="#contact" class="site-nav__link">Contact</a></li>
-          <li>
-            <a href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener noreferrer" class="site-nav__link site-nav__link--external">
-              Instagram <span aria-hidden="true">↗</span>
-            </a>
-          </li>
+  <header class="header" data-header>
+    <div class="header__in">
+      <a class="brand" href="#topo" aria-label="Iris Tattoo — voltar ao início">IRIS</a>
+      <nav class="nav" aria-label="Navegação principal" data-nav>
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#trabalhos" data-nav-link>Trabalhos</a></li>
+          <li><a class="nav__link" href="#videos" data-nav-link>V&#237;deos</a></li>
+          <li><a class="nav__link" href="#sobre" data-nav-link>Sobre</a></li>
+          <li><a class="nav__link" href="#orcamento" data-nav-link>Orçamento</a></li>
+          <li class="nav__mobile"><a class="nav__link" href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener">Instagram ↗</a></li>
         </ul>
-        <a href="#contact" class="btn-booking">Booking</a>
       </nav>
-
-      <button
-        type="button"
-        class="menu-toggle"
-        id="menuToggle"
-        aria-expanded="false"
-        aria-controls="mobileMenu"
-        aria-label="Abrir menu de navegação"
-      >
-        <span class="menu-toggle__text">Menu</span>
-      </button>
+      <div class="header__actions">
+        <a class="ig" href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener" aria-label="Instagram de Iris Tattoo (abre em nova aba)">Instagram ↗</a>
+        <a class="btn btn--sm" href="https://wa.me/message/47OL2UZFE2QZA1" target="_blank" rel="noopener">Pedir orçamento</a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu" data-burger>
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- Menu Mobile Drawer -->
-  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-    <div class="mobile-menu__inner container">
-      <div class="mobile-menu__meta">
-        <span class="mono-tag">[NAVEGAÇÃO — @IRISTATTOO_]</span>
-        <button type="button" class="mobile-menu__close" id="menuClose" aria-label="Fechar menu">
-          Fechar
-        </button>
-      </div>
-
-      <nav aria-label="Navegação mobile">
-        <ul class="mobile-menu__list">
-          <li><a href="#works" class="mobile-menu__link" data-mobile-link>Works</a></li>
-          <li><a href="#about" class="mobile-menu__link" data-mobile-link>About</a></li>
-          <li><a href="#contact" class="mobile-menu__link" data-mobile-link>Contact</a></li>
-          <li><a href="#contact" class="mobile-menu__link" data-mobile-link>Booking</a></li>
-        </ul>
-      </nav>
-
-      <div class="mobile-menu__footer">
-        <a href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener noreferrer" class="underline-link">
-          instagram.com/iristattoo_ ↗
-        </a>
-      </div>
-    </div>
+  <div class="menu" id="menu-mobile" hidden data-menu>
+    <nav aria-label="Navegação móvel">
+      <ul class="menu__list">
+        <li><a class="menu__link" href="#trabalhos">Trabalhos</a></li>
+        <li><a class="menu__link" href="#videos">V&#237;deos</a></li>
+        <li><a class="menu__link" href="#sobre">Sobre</a></li>
+        <li><a class="menu__link" href="#orcamento">Orçamento</a></li>
+        <li><a class="menu__link" href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener">Instagram ↗</a></li>
+        <li><a class="menu__link" href="https://www.threads.com/@iristattoo_" target="_blank" rel="noopener">Threads ↗</a></li>
+      </ul>
+      <a class="btn" href="https://wa.me/message/47OL2UZFE2QZA1" target="_blank" rel="noopener">Pedir orçamento</a>
+    </nav>
   </div>
 
-  <main id="main-content">
-    <!-- Hero Editorial Assimétrico -->
-    <section class="hero" id="top" aria-labelledby="heroTitle">
-      <div class="container">
-        <div class="hero__topbar reveal-item">
-          <span class="mono-tag">[PORTFOLIO ARCHIVE — @IRISTATTOO_]</span>
-          <span class="mono-tag" data-config-location>JOÃO PESSOA / PB</span>
+  <main id="topo">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="hero__grid">
+        <figure class="hero__photo">
+          <img src="assets/images/avatar-hero.jpg" width="1080" height="1080" fetchpriority="high" decoding="async" alt="Retrato de Iris Xavier, tatuadora, em seu est&atilde;dio.">
+        </figure>
+
+        <div class="hero__intro">
+          <p class="eyebrow reveal">( Portfólio — 2026 )</p>
+          <h1 class="visually-hidden">Iris Tattoo — tatuagem autoral em João Pessoa</h1>
+          <p class="hero__lead reveal">Blackwork e fineline desenhados à mão, em João Pessoa.</p>
+          <ul class="hero__links">
+            <li><a class="arrow" href="#trabalhos">Ver trabalhos <span aria-hidden="true">↓</span></a></li>
+            <li><a class="arrow" href="#orcamento">Pedir orçamento <span aria-hidden="true">→</span></a></li>
+          </ul>
+          <p class="hero__meta reveal">Jo&#227;o Pessoa &#8212; PB, Brasil</p>
         </div>
 
-        <h1 class="hero__title reveal-item" id="heroTitle">
-          IRIS <span class="hero__title-italic">Xavier</span>
-        </h1>
-
-        <div class="hero__grid">
-          <div class="hero__intro reveal-item">
-            <p class="hero__statement" data-config-statement>
-              Arquivo autoral de tatuagem como expressão visual contemporânea. Seleção de trabalhos publicados originalmente em
-              <a href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener noreferrer" class="underline-link">@iristattoo_</a>.
-            </p>
-
-            <div class="hero__actions">
-              <a href="#works" class="hero__scroll-cue">
-                <span>Explorar trabalhos</span>
-                <span aria-hidden="true">↓</span>
-              </a>
-            </div>
-
-            <dl class="hero__specs">
-              <div class="hero__spec-row">
-                <dt class="mono-tag">ARQUIVO</dt>
-                <dd class="mono-tag" id="worksCountLabel">10 TRABALHOS SELECIONADOS</dd>
-              </div>
-              <div class="hero__spec-row">
-                <dt class="mono-tag">CANAL OFICIAL</dt>
-                <dd class="mono-tag">@IRISTATTOO_</dd>
-              </div>
-              <div class="hero__spec-row">
-                <dt class="mono-tag">AGENDAMENTO</dt>
-                <dd class="mono-tag" data-config-status>[CONSULTAR DISPONIBILIDADE]</dd>
-              </div>
-            </dl>
-          </div>
-
-          <figure class="hero__featured reveal-item">
-            <button
-              type="button"
-              class="gallery-trigger hero__media-frame"
-              data-lightbox-index="0"
-              aria-label="Ampliar trabalho em destaque 01"
-            >
-              <img
-                src="assets/images/portfolio/work-01.jpg"
-                alt="Trabalho autoral de tatuagem por Iris Tattoo — Arquivo 01"
-                width="1000"
-                height="1250"
-                fetchpriority="high"
-                decoding="async"
-                class="editorial-img"
-                data-placeholder-id="01"
-                data-placeholder-file="assets/images/portfolio/work-01.jpg"
-                data-placeholder-ratio="4:5"
-              >
-            </button>
-            <figcaption class="hero__caption">
-              <span class="mono-tag">[00 — FEATURED PLATE]</span>
-              <span class="mono-tag">CLIQUE PARA AMPLIAR</span>
-            </figcaption>
-          </figure>
+        <div class="hero__lockup" aria-hidden="true">
+          <span class="hero__name anim-line"><span>IRIS</span></span>
+          <span class="hero__sub anim-line"><span>Tatuagem autoral</span></span>
         </div>
       </div>
     </section>
 
-    <!-- Portfolio / Works (Grid Editorial Assimétrico sem filtros) -->
-    <section class="works section-ruled" id="works" aria-labelledby="worksHeading">
-      <div class="container">
-        <div class="section-header reveal-item">
-          <div class="section-header__index">
-            <span class="mono-tag">[01]</span>
-            <h2 class="section-title" id="worksHeading">Selected Works</h2>
-          </div>
-          <p class="section-header__note mono-tag">
-            SELEÇÃO CURATORIAL — @IRISTATTOO_
-          </p>
-        </div>
+    <!-- TRABALHOS -->
+    <section class="works" id="trabalhos" aria-labelledby="titulo-trabalhos">
+      <header class="sec-head">
+        <p class="eyebrow reveal">( 01 )</p>
+        <h2 class="sec-title reveal" id="titulo-trabalhos">Trabalhos</h2>
+        <p class="sec-intro reveal">Uma seleção de tatuagens autorais em blackwork e fineline. Toque em uma imagem para ampliar. <span class="sec-count">( 14 )</span></p>
+      </header>
 
-        <!-- O grid editorial é populado dinamicamente via js/gallery.js -->
-        <div class="editorial-grid" id="editorialGallery" role="list"></div>
+      <ul class="grid" data-gallery>
+<!-- GALLERY:START -->
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w01" aria-label="Ampliar: Olho geom&#233;trico" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-02.jpg" data-title="Olho geom&#233;trico" data-tag="Blackwork">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-02.jpg" width="1200" height="1200" alt="Tatuagem de um olho dentro de um tri&#226;ngulo geom&#233;trico no antebra&#231;o." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w02" aria-label="Ampliar: Astronauta" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-03.jpg" data-title="Astronauta" data-tag="Fineline">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-03.jpg" width="1200" height="1200" alt="Tatuagem de astronauta em uma composi&#231;&#227;o espacial no bra&#231;o." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w03" aria-label="Ampliar: Mulher com cora&#231;&#227;o" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-04.jpg" data-title="Mulher com cora&#231;&#227;o" data-tag="Fineline">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-04.jpg" width="1200" height="1200" alt="Tatuagem de figura feminina com flores e um cora&#231;&#227;o no bra&#231;o." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w04" aria-label="Ampliar: Flash bot&#226;nico" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-05.jpg" data-title="Flash bot&#226;nico" data-tag="Flash">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-05.jpg" width="1200" height="1200" alt="Desenhos autorais de ramos e flores preparados para tatuagem." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w05" aria-label="Ampliar: Cacto" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-06.jpg" data-title="Cacto" data-tag="Fineline">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-06.jpg" width="1200" height="1200" alt="Tatuagem de cactos sob o sol, emoldurada como uma carta no bra&#231;o." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w06" aria-label="Ampliar: Ramo de flores" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-07.jpg" data-title="Ramo de flores" data-tag="Fineline">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-07.jpg" width="1200" height="1200" alt="Tatuagem delicada de flores e folhas em tra&#231;o fino." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w07" aria-label="Ampliar: Pote m&#225;gico" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-08.jpg" data-title="Pote m&#225;gico" data-tag="Blackwork">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-08.jpg" width="1200" height="1200" alt="Tatuagem de um pote com lua, estrelas e pequenas casas, acompanhada da frase just breathe." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w08" aria-label="Ampliar: Figura com chap&#233;u de flores" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-09.jpg" data-title="Figura com chap&#233;u de flores" data-tag="Fineline">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-09.jpg" width="1200" height="1200" alt="Tatuagem de uma mulher com tran&#231;as e chap&#233;u decorado com flores." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w09" aria-label="Ampliar: Retrato de casal" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-10.jpg" data-title="Retrato de casal" data-tag="Fineline">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-10.jpg" width="1200" height="1200" alt="Tatuagem em tra&#231;o fino retratando um casal em frente a uma casa." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w10" aria-label="Ampliar: Cora&#231;&#227;o anat&ocirc;mico" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-11.jpg" data-title="Cora&#231;&#227;o anat&ocirc;mico" data-tag="Blackwork">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-11.jpg" width="1200" height="1200" alt="Tatuagem de cora&#231;&#227;o anat&ocirc;mico cercado por flores no ombro." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w11" aria-label="Ampliar: Borboleta" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-12.jpg" data-title="Borboleta" data-tag="Flash">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-12.jpg" width="1200" height="1200" alt="Desenho de borboleta em preto e cinza preparado para tatuagem." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w12" aria-label="Ampliar: Astronauta no espa&#231;o" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-13.jpg" data-title="Astronauta no espa&#231;o" data-tag="Fineline">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-13.jpg" width="1200" height="1200" alt="Tatuagem de astronauta flutuando entre planetas e estrelas." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w13" aria-label="Ampliar: Escorpi&#227;o" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-14.jpg" data-title="Escorpi&#227;o" data-tag="Blackwork">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-14.jpg" width="1200" height="1200" alt="Tatuagem de escorpi&#227;o estilizado no antebra&#231;o." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <li class="tile">
+        <button class="tile__btn" type="button" data-open="w14" aria-label="Ampliar: Borboleta com flores" aria-haspopup="dialog" data-jpg="assets/images/iris-tattoo-15.jpg" data-title="Borboleta com flores" data-tag="Blackwork">
+          <span class="tile__frame"><img src="assets/images/iris-tattoo-15.jpg" width="1200" height="1200" alt="Desenho de borboleta com flores e folhagens para tatuagem." loading="lazy" decoding="async"></span>
+        </button>
+      </li>
+      <!-- GALLERY:END -->
+        <li class="grid__note reveal">
+          <p class="eyebrow">( + )</p>
+          <p>Mais trabalhos, flashes disponíveis e o dia a dia do estúdio estão no perfil.</p>
+          <a class="arrow" href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener">@iristattoo_ no Instagram <span aria-hidden="true">↗</span></a>
+        </li>
+      </ul>
+    </section>
+
+
+    <section class="videos" id="videos" aria-labelledby="titulo-videos">
+      <header class="sec-head"><p class="eyebrow reveal">( 02 )</p><h2 class="sec-title reveal" id="titulo-videos">V&#237;deos</h2><p class="sec-intro reveal">Um pouco do processo e dos trabalhos em movimento.</p></header>
+      <div class="video-grid">
+        <figure class="video-card"><video controls playsinline preload="metadata" poster="assets/images/iris-tattoo-02.jpg"><source src="assets/videos/iris-tattoo-video-01.mp4" type="video/mp4">Seu navegador n&#227;o oferece suporte a v&iacute;deo.</video><figcaption>Trabalho autoral 01</figcaption></figure>
+        <figure class="video-card"><video controls playsinline preload="metadata" poster="assets/images/iris-tattoo-03.jpg"><source src="assets/videos/iris-tattoo-video-02.mp4" type="video/mp4">Seu navegador n&#227;o oferece suporte a v&iacute;deo.</video><figcaption>Trabalho autoral 02</figcaption></figure>
+        <figure class="video-card"><video controls playsinline preload="metadata" poster="assets/images/iris-tattoo-04.jpg"><source src="assets/videos/iris-tattoo-video-03.mp4" type="video/mp4">Seu navegador n&#227;o oferece suporte a v&iacute;deo.</video><figcaption>Trabalho autoral 03</figcaption></figure>
+        <figure class="video-card"><video controls playsinline preload="metadata" poster="assets/images/iris-tattoo-06.jpg"><source src="assets/videos/iris-tattoo-video-04.mp4" type="video/mp4">Seu navegador n&#227;o oferece suporte a v&iacute;deo.</video><figcaption>Trabalho autoral 04</figcaption></figure>
+        <figure class="video-card"><video controls playsinline preload="metadata" poster="assets/images/iris-tattoo-07.jpg"><source src="assets/videos/iris-tattoo-video-05.mp4" type="video/mp4">Seu navegador n&#227;o oferece suporte a v&iacute;deo.</video><figcaption>Trabalho autoral 05</figcaption></figure>
+        <figure class="video-card"><video controls playsinline preload="metadata" poster="assets/images/iris-tattoo-11.jpg"><source src="assets/videos/iris-tattoo-video-06.mp4" type="video/mp4">Seu navegador n&#227;o oferece suporte a v&iacute;deo.</video><figcaption>Trabalho autoral 06</figcaption></figure>
       </div>
     </section>
 
-    <!-- About the Artist -->
-    <section class="about section-ruled" id="about" aria-labelledby="aboutHeading">
-      <div class="container">
-        <div class="section-header reveal-item">
-          <div class="section-header__index">
-            <span class="mono-tag">[02]</span>
-            <h2 class="section-title" id="aboutHeading">About the Artist</h2>
-          </div>
-          <span class="mono-tag">PERFIL &amp; ABORDAGEM</span>
+    <!-- SOBRE -->
+    <section class="about" id="sobre" aria-labelledby="titulo-sobre">
+      <p class="side-label" aria-hidden="true">Tatuadora — João Pessoa</p>
+      <div class="about__head">
+        <p class="eyebrow reveal">( 03 )</p>
+        <h2 class="sec-title reveal" id="titulo-sobre">Sobre</h2>
+      </div>
+
+      <blockquote class="lead reveal">
+        <p>“Cada tatuagem é pensada para ser <em>única</em>, feita para uma pessoa, e não para ser repetida.”</p>
+        <cite>Iris, em publicação de 2026</cite>
+      </blockquote>
+
+      <div class="about__cols">
+        <figure class="about__artist-portrait">
+          <img src="assets/images/iris-tattoo-01.jpg" width="1080" height="1080" loading="eager" decoding="async" alt="Retrato de Iris Xavier, tatuadora, sorrindo em seu est&uacute;dio.">
+        </figure>
+        <div class="about__artist-intro reveal">
+          <h3>A artista</h3>
+          <p>Iris Xavier tatua em Jo&#227;o Pessoa, na Para&#237;ba, com artes autorais. Ela desenha desde crian&#231;a e chegou &#224; tatuagem quando surgiu a oportunidade de aprender em um est&#250;dio. &#8220;Desde ent&#227;o tudo mudou e hoje meu maior foco &#233; o blackwork&#8221;, contou em 2021.</p>
+        </div>
+      </div>
+
+      <div class="about__details">
+        <div class="about__bio-note reveal">
+          <p>Hoje s&#227;o oito anos transformando ideias em tatuagens exclusivas, como ela escreve na pr&#243;pria bio. E o que a move &#233; claro: &#8220;Aumentar a autoestima das pessoas atrav&#233;s da minha arte &#233; o que mais me motiva a buscar evoluir.&#8221;</p>
         </div>
 
-        <div class="about__grid">
-          <figure class="about__portrait reveal-item">
-            <div class="about__portrait-frame">
-              <img
-                src="assets/images/artist/iris-portrait.webp"
-                alt="Retrato da artista tatuadora Iris (@iristattoo_)"
-                width="900"
-                height="1200"
-                loading="lazy"
-                decoding="async"
-                class="editorial-img"
-                data-placeholder-id="ARTIST"
-                data-placeholder-file="assets/images/artist/iris-portrait.webp"
-                data-placeholder-ratio="3:4"
-              >
+        <ol class="styles">
+          <li class="reveal"><span class="styles__num">01</span><h3>Blackwork</h3><p>O foco do trabalho: preto s&#243;lido, cinza e pontilhismo em desenhos criados para uma &#250;nica pessoa.</p></li>
+          <li class="reveal"><span class="styles__num">02</span><h3>Fineline</h3><p>Tra&#231;o fino e delicado, em pe&#231;as de linha e pontilhismo como as luas e os perfis do portf&#243;lio.</p></li>
+          <li class="reveal"><span class="styles__num">03</span><h3>Flash</h3><p>Desenhos prontos para quem quer reservar. Os dispon&#237;veis ficam nos destaques do perfil.</p></li>
+        </ol>
+
+        <div class="about__process-row">
+          <div class="about__process-copy">
+            <div class="about__block reveal">
+              <h3>O processo</h3>
+              <p>O desenho &#233; feito &#224; m&#227;o. &#8220;O desenho &#224; m&#227;o me faz sentir a arte de um jeito diferente&#8221;, escreveu ela em 2025. Entre as refer&#234;ncias que citou, em 2020, est&#227;o @byabrasil, @pedrongomes e @scndart.</p>
             </div>
-            <figcaption class="about__caption mono-tag">
-              <span>IRIS — @IRISTATTOO_</span>
-              <span>[RETRATO PENDENTE DE ARQUIVO LOCAL]</span>
-            </figcaption>
-          </figure>
-
-          <div class="about__content reveal-item">
-            <p class="about__lead" data-config-bio-lead>
-              Iris desenvolve projetos autorais de tatuagem documentados publicamente através de seu perfil
-              <a href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener noreferrer" class="underline-link">@iristattoo_</a>,
-              tratando cada peça como uma composição gráfica única pensada para a anatomia e o tempo da pele.
-            </p>
-
-            <div class="about__body" data-config-bio-body>
-              <p class="placeholder-notice">
-                [NOTA DE DESENVOLVIMENTO — CONTEÚDO BIOGRÁFICO]: Este bloco está preparado para receber o texto oficial da bio, manifestos de processo criativo, especialidades técnicas e cidade/estúdio extraídos diretamente do perfil público @iristattoo_, evitando qualquer informação não verificada.
-              </p>
-            </div>
-
-            <dl class="about__meta-list">
-              <div class="about__meta-item">
-                <dt class="mono-tag">PORTFÓLIO DIGITAL</dt>
-                <dd>
-                  <a href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener noreferrer" class="underline-link">
-                    instagram.com/iristattoo_ ↗
-                  </a>
-                </dd>
-              </div>
-              <div class="about__meta-item">
-                <dt class="mono-tag">LOCAL DE ATENDIMENTO</dt>
-                <dd data-config-studio>João Pessoa / PB</dd>
-              </div>
-              <div class="about__meta-item">
-                <dt class="mono-tag">PROCESSO</dt>
-                <dd>Atendimento mediante consulta prévia e alinhamento visual direto com a artista.</dd>
-              </div>
-            </dl>
+            <figure class="press reveal">
+              <blockquote><p>&#8220;Iris &#233; uma artista que a gente j&#225; acompanha h&#225; um bom tempo e cada ano que passa ela nos surpreende com a qualidade do seu trabalho.&#8221;</p></blockquote>
+              <figcaption>Tattoo2me, em 2021</figcaption>
+            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Booking / Contact -->
-    <section class="contact section-ruled" id="contact" aria-labelledby="contactHeading">
-      <div class="container">
-        <div class="section-header reveal-item">
-          <div class="section-header__index">
-            <span class="mono-tag">[03]</span>
-            <h2 class="section-title" id="contactHeading">Booking &amp; Inquiries</h2>
-          </div>
-          <span class="mono-tag">CONTATO DIRETO</span>
-        </div>
-
-        <div class="contact__grid">
-          <div class="contact__primary reveal-item">
-            <p class="contact__headline">
-              Vamos conversar sobre o seu <span class="italic-accent">próximo projeto.</span>
-            </p>
-            <p class="contact__subcopy">
-              Os agendamentos e orçamentos são conduzidos diretamente pela artista. Utilize o canal oficial no Instagram ou prepare abaixo as especificações iniciais da sua ideia para agilizar o primeiro contato.
-            </p>
-
-            <div class="contact__channels">
-              <a
-                href="https://www.instagram.com/iristattoo_/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="cta-primary"
-              >
-                <span>Enviar mensagem no Instagram (@iristattoo_)</span>
-                <span aria-hidden="true">↗</span>
-              </a>
-
-              <!-- Exibido automaticamente caso um número público verificado seja inserido em SITE_CONFIG -->
-              <a
-                href="#"
-                class="cta-secondary is-hidden"
-                id="whatsappDirectLink"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>Contato via WhatsApp</span>
-                <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Compositor de Briefing Rápido (Zero backend, gera texto formatado para DM) -->
-          <div class="contact__brief reveal-item">
-            <form class="brief-form" id="briefForm" novalidate>
-              <div class="brief-form__header">
-                <span class="mono-tag">[PREPARAR MENSAGEM PARA DM]</span>
-              </div>
-
-              <div class="brief-form__field">
-                <label for="tattooIdea" class="mono-tag">IDEIA OU REFERÊNCIA</label>
-                <input
-                  type="text"
-                  id="tattooIdea"
-                  name="idea"
-                  placeholder="Ex.: Composição botânica / projeto autoral..."
-                  autocomplete="off"
-                >
-              </div>
-
-              <div class="brief-form__row">
-                <div class="brief-form__field">
-                  <label for="tattooPlacement" class="mono-tag">LOCAL DO CORPO</label>
-                  <input
-                    type="text"
-                    id="tattooPlacement"
-                    name="placement"
-                    placeholder="Ex.: Antebraço, ombro, costas"
-                    autocomplete="off"
-                  >
-                </div>
-
-                <div class="brief-form__field">
-                  <label for="tattooSize" class="mono-tag">TAMANHO APROX. (CM)</label>
-                  <input
-                    type="text"
-                    id="tattooSize"
-                    name="size"
-                    placeholder="Ex.: 12 cm"
-                    autocomplete="off"
-                  >
-                </div>
-              </div>
-
-              <div class="brief-form__field">
-                <label for="tattooNotes" class="mono-tag">OBSERVAÇÕES / DISPONIBILIDADE</label>
-                <textarea
-                  id="tattooNotes"
-                  name="notes"
-                  rows="3"
-                  placeholder="Informe cidade, dias preferenciais ou detalhes adicionais..."
-                ></textarea>
-              </div>
-
-              <div class="brief-form__actions">
-                <button type="submit" class="btn-copy-brief" id="copyBriefBtn">
-                  Copiar resumo para colar no Instagram
-                </button>
-                <p class="brief-form__feedback mono-tag" id="briefFeedback" role="status" aria-live="polite"></p>
-              </div>
-            </form>
+    <!-- ORÇAMENTO -->
+    <section class="booking" id="orcamento" aria-labelledby="titulo-orcamento">
+      <div class="booking__in">
+        <p class="eyebrow reveal">( 04 )</p>
+        <h2 class="booking__title reveal" id="titulo-orcamento">Peça seu <em>orçamento</em></h2>
+        <div class="booking__row">
+          <p class="booking__text reveal">Os orçamentos são feitos pelo WhatsApp ou pela Direct do Instagram. Descreva a ideia, o local do corpo e o tamanho aproximado.</p>
+          <div class="booking__actions reveal">
+            <a class="btn btn--lg" href="https://wa.me/message/47OL2UZFE2QZA1" target="_blank" rel="noopener">Pedir orçamento no WhatsApp <span aria-hidden="true">→</span></a>
+            <a class="arrow" href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener">@iristattoo_ no Instagram <span aria-hidden="true">↗</span></a>
+            <a class="arrow" href="https://www.threads.com/@iristattoo_" target="_blank" rel="noopener">@iristattoo_ no Threads <span aria-hidden="true">↗</span></a>
           </div>
         </div>
+        <p class="booking__place reveal">João Pessoa — Paraíba, Brasil</p>
       </div>
     </section>
   </main>
 
-  <!-- Footer Minimalista com Tipografia Oversized -->
-  <footer class="site-footer section-ruled">
-    <div class="container">
-      <div class="site-footer__top">
-        <div class="site-footer__col">
-          <span class="mono-tag">ARTISTA</span>
-          <p>Iris Tattoo</p>
-        </div>
-
-        <div class="site-footer__col">
-          <span class="mono-tag">SOCIAL</span>
-          <a href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener noreferrer" class="underline-link">
-            @iristattoo_ ↗
-          </a>
-        </div>
-
-        <div class="site-footer__col">
-          <span class="mono-tag">LOCALIZAÇÃO</span>
-          <p data-config-footer-location>João Pessoa / PB</p>
-        </div>
-
-        <div class="site-footer__col site-footer__col--right">
-          <button type="button" class="back-to-top" id="backToTop">
-            Voltar ao topo <span aria-hidden="true">↑</span>
-          </button>
-        </div>
+  <footer class="footer">
+    <p class="footer__name" aria-hidden="true">IRIS</p>
+    <div class="footer__cols">
+      <ul class="footer__nav">
+        <li><a href="#trabalhos">Trabalhos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#videos">V&#237;deos</a></li>
+        <li><a href="#orcamento">Orçamento</a></li>
+        <li><a href="https://www.instagram.com/iristattoo_/" target="_blank" rel="noopener">Instagram ↗</a></li>
+        <li><a href="https://www.threads.com/@iristattoo_" target="_blank" rel="noopener">Threads ↗</a></li>
+        <li><a href="https://wa.me/message/47OL2UZFE2QZA1" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+      </ul>
+      <div class="footer__meta">
+        <p>João Pessoa — Paraíba, Brasil</p>
+        <p>© 2026 Iris Xavier — Iris Tattoo</p>
+        <p class="footer__credits">Fotos: Iris Xavier, publicadas originalmente em @iristattoo_ (Instagram e Threads) e no Tattoo2me.</p>
       </div>
-
-      <div class="site-footer__wordmark" aria-hidden="true">
-        IRIS TATTOO
-      </div>
-
-      <div class="site-footer__bottom">
-        <span class="mono-tag">© <span id="currentYear">2026</span> IRIS TATTOO. TODOS OS DIREITOS RESERVADOS.</span>
-        <span class="mono-tag">PORTFOLIO ARCHIVE</span>
-      </div>
+      <a class="totop" href="#topo">Voltar ao topo <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 
-  <!-- Lightbox Fullscreen Acessível -->
-  <div
-    class="lightbox"
-    id="lightbox"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="lightboxTitle"
-    aria-hidden="true"
-  >
-    <div class="lightbox__backdrop" data-lightbox-close></div>
-
-    <div class="lightbox__container">
-      <header class="lightbox__header">
-        <div class="lightbox__counter mono-tag" id="lightboxCounter">01 / 10</div>
-        <h2 class="lightbox__title mono-tag" id="lightboxTitle">WORK 01</h2>
-        <button
-          type="button"
-          class="lightbox__close"
-          id="lightboxClose"
-          aria-label="Fechar visualização em tela cheia (Esc)"
-        >
-          Fechar [ESC]
-        </button>
-      </header>
-
-      <div class="lightbox__stage" id="lightboxStage">
-        <button
-          type="button"
-          class="lightbox__nav lightbox__nav--prev"
-          id="lightboxPrev"
-          aria-label="Imagem anterior"
-        >
-          <span aria-hidden="true">←</span>
-        </button>
-
-        <figure class="lightbox__figure">
-          <div class="lightbox__media-wrap" id="lightboxMediaWrap"></div>
-          <figcaption class="lightbox__caption mono-tag" id="lightboxCaption"></figcaption>
-        </figure>
-
-        <button
-          type="button"
-          class="lightbox__nav lightbox__nav--next"
-          id="lightboxNext"
-          aria-label="Próxima imagem"
-        >
-          <span aria-hidden="true">→</span>
-        </button>
-      </div>
+  <dialog class="lb" id="lightbox" aria-labelledby="lb-titulo">
+    <div class="lb__bar">
+      <p class="lb__title" id="lb-titulo"><span data-lb-name></span> <span class="lb__tag" data-lb-tag></span></p>
+      <p class="lb__count" data-lb-count aria-live="polite"></p>
     </div>
-  </div>
+    <div class="lb__stage">
+      <button class="lb__nav lb__nav--prev" type="button" data-lb-prev aria-label="Trabalho anterior">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <figure class="lb__fig" data-lb-fig></figure>
+      <button class="lb__nav lb__nav--next" type="button" data-lb-next aria-label="Próximo trabalho">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+    </div>
+    <button class="lb__close" type="button" data-lb-close aria-label="Fechar (Esc)">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+  </dialog>
 
-  <script type="module" src="/script.js"></script>
+  <div class="cursor" aria-hidden="true" data-cursor><span data-cursor-label></span></div>
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <script type="module" src="main.js"></script>
 </body>
 </html>
