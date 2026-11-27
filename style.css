@@ -108,8 +108,6 @@ body.no-scroll { overflow: hidden; }
 .sec-head { padding: 22vw var(--mx) 12vw; display: grid; gap: 14px; }
 .sec-title { font: 400 clamp(44px, 14vw, 220px)/0.86 var(--font-display); text-transform: uppercase; letter-spacing: -.005em; margin-left: -0.03em; }
 .sec-intro { max-width: 36ch; font-size: 15px; line-height: 1.65; color: var(--text-2); }
-.sec-count { color: var(--brass); font-variant-numeric: tabular-nums; white-space: nowrap; }
-
 /* ---------- galeria ---------- */
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 6vw, 64px) var(--g); padding: 0 var(--mx); align-items: start; }
 .tile { position: relative; min-width: 0; }
@@ -150,7 +148,6 @@ body.no-scroll { overflow: hidden; }
 .about__bio-note { max-width: 70ch; }
 .about__bio-note p { color: var(--text-2); font-size: 17px; }
 .styles { display: grid; gap: 32px; }
-.styles__num { display: block; font: 500 11px/1 var(--font-body); letter-spacing: .2em; color: var(--brass); margin-bottom: 10px; }
 .styles p { color: var(--text-2); font-size: 15px; max-width: 32ch; }
 .about__process-row { display: block; }
 .about__process-copy { display: grid; gap: clamp(28px, 4vw, 48px); align-content: start; }
