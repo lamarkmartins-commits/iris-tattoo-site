@@ -83,6 +83,7 @@ export function initGallery() {
 
   dialog.addEventListener('close', () => {
     document.body.classList.remove('no-scroll');
+    closing = false;
     fig.replaceChildren();
     index = -1;
     if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
@@ -93,6 +94,10 @@ export function initGallery() {
     close();
   });
   dialog.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      close();
+    }
     if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
     if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
   });
